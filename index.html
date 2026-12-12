@@ -3,15 +3,46 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Christopher Terry | Technical Troubleshooter &amp; Safety Trainer</title>
-<meta name="description" content="Christopher Terry, Grapevine TX (DFW). Technical troubleshooter and safety trainer: systems diagnostics, root cause analysis and procedures people actually follow.">
+<title>Christopher Terry | Critical Systems Reliability &amp; Diagnostics Specialist</title>
+<meta name="description" content="Christopher Terry, Grapevine TX (DFW). Critical Systems Reliability & Diagnostics Specialist: electrical and cooling troubleshooting, NFPA 70E, LOTO, and governed MOPs/SOPs.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Christopher Terry | Technical Troubleshooter & Safety Trainer">
-<meta property="og:description" content="Systems diagnostics, root cause analysis and procedures people actually follow. Grapevine, TX (DFW).">
+<meta property="og:url" content="https://chrisjterryit.github.io/">
+<meta property="og:title" content="Christopher Terry | Critical Systems Reliability & Diagnostics Specialist">
+<meta property="og:description" content="13 years governing OSHA / NFPA 70E safety compliance and training 400+ workers, then 8 years diagnosing industrial electrical, hydraulic, and cooling systems in DFW.">
 <meta name="theme-color" content="#14213D">
+<link rel="canonical" href="https://chrisjterryit.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Christopher Terry",
+  "jobTitle": "Critical Systems Reliability & Diagnostics Specialist",
+  "url": "https://chrisjterryit.github.io/",
+  "email": "mailto:chrisjterry.it@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Grapevine",
+    "addressRegion": "TX",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/in/chris-terry-safetytr",
+    "https://github.com/chrisjterryit"
+  ],
+  "knowsAbout": [
+    "Critical Facilities Reliability",
+    "Electrical and Cooling Diagnostics",
+    "NFPA 70E",
+    "Lockout/Tagout (LOTO)",
+    "Methods of Procedure (MOP)",
+    "Standard Operating Procedures (SOP)",
+    "Root Cause Analysis"
+  ]
+}
+</script>
 <style>
   /* Palette: navy (trust, authority) + ANSI safety orange #FF7900 (Z535) as accent.
      Orange is only used on navy, as a button fill with navy text, or as decoration. */
@@ -32,6 +63,14 @@
   * { box-sizing: border-box; }
   html { scroll-padding-top: 72px; }
   @media (max-width: 760px) { html { scroll-padding-top: 125px; } }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
   body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); font-size: 18px; line-height: 1.65; }
   a { color: var(--link); font-weight: 600; }
   a:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
@@ -57,7 +96,7 @@
     nav a { font-size: 15px; }
   }
 
-  /* Bands (explicit classes, not DOM order) */
+  /* Bands */
   section { padding: 80px 1.25rem; }
   .band-alt { background: var(--alt); }
   .band-alt .card { background: var(--bg); }
@@ -76,24 +115,25 @@
 
   /* Hero */
   #hero { background: var(--navy); color: #fff; text-align: center; padding: 96px 1.25rem; }
-  #hero h1 { color: #fff; font-weight: 700; font-size: clamp(2.6rem, 7vw, 4rem); letter-spacing: .01em; margin: 0 0 .75rem; }
-  .headline { font-family: var(--head); font-weight: 600; color: var(--orange); font-size: clamp(1.15rem, 2.8vw, 1.5rem); max-width: 780px; margin: 0 auto 1.5rem; }
-  .summary { max-width: 680px; margin: 0 auto 2rem; color: var(--navy-soft); }
+  #hero h1 { color: #fff; font-weight: 700; font-size: clamp(2.6rem, 7vw, 4rem); letter-spacing: .01em; margin: 0 0 .5rem; }
+  .headline { font-family: var(--head); font-weight: 600; color: var(--orange); font-size: clamp(1.25rem, 3vw, 1.65rem); max-width: 820px; margin: 0 auto .4rem; }
+  .subhead { font-family: var(--head); font-weight: 500; color: #fff; font-size: clamp(1.05rem, 2.2vw, 1.25rem); letter-spacing: .03em; max-width: 780px; margin: 0 auto 1.4rem; }
+  .summary { max-width: 700px; margin: 0 auto 2rem; color: var(--navy-soft); }
   .btn { display: inline-block; background: var(--orange); color: var(--navy); font-family: var(--head); font-weight: 700; letter-spacing: .06em; font-size: 17px; text-transform: uppercase; text-decoration: none; padding: .8rem 1.8rem; border-radius: 3px; }
   .btn:hover { background: #FF9433; }
   .hero-actions { display: flex; flex-wrap: wrap; gap: .9rem; justify-content: center; }
   .btn-outline { background: transparent; color: #fff; border: 2px solid var(--orange); padding: calc(.8rem - 2px) calc(1.8rem - 2px); }
   .btn-outline:hover { background: rgba(255,121,0,.15); }
-  #hero .meta { color: var(--navy-soft); margin-top: 1.25rem; }
+  #hero .meta { color: var(--navy-soft); margin-top: 1.35rem; }
 
-  /* Quotes */
+  /* Quotes & Story */
   figure.quote { margin: 0 0 2.5rem; text-align: center; }
   figure.quote blockquote { margin: 0; font-style: italic; font-size: 1.2rem; color: var(--navy); }
   figure.quote figcaption { margin-top: .4rem; font-size: 15px; color: var(--muted); }
   .story-block { padding: 1.5rem 0; border-top: 1px solid var(--line); }
   .story-block:first-of-type { border-top: 0; }
 
-  /* Cards */
+  /* Cards & Grids */
   .card { border: 1px solid var(--line); border-left: 4px solid var(--navy); border-radius: 4px; padding: 1.4rem 1.5rem; }
   .stack { display: grid; gap: 1.25rem; }
   .job-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; align-items: baseline; }
@@ -108,12 +148,17 @@
   .feature li + li { margin-top: .35rem; }
   .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 
-  /* Projects */
-  .project-title { text-align: center; max-width: 820px; margin: 0 auto 2rem; }
+  /* Projects & Impact Strip */
+  .project-title { text-align: center; max-width: 820px; margin: 0 auto 1.5rem; }
   .project-title h3 { font-size: clamp(1.45rem, 3vw, 1.8rem); }
+  .metrics-strip { display: grid; gap: .9rem; grid-template-columns: 1fr; margin: 0 auto 1.75rem; }
+  @media (min-width: 760px) { .metrics-strip { grid-template-columns: repeat(3, 1fr); } }
+  .metric-box { background: var(--navy); color: #fff; border-top: 4px solid var(--orange); border-radius: 4px; padding: 1rem 1.1rem; text-align: center; }
+  .metric-box strong { display: block; font-family: var(--head); font-size: 1.45rem; color: var(--orange); line-height: 1.2; }
+  .metric-box span { display: block; font-size: 15px; color: var(--navy-soft); margin-top: .25rem; }
   ol.steps { margin: 0; padding-left: 1.3rem; }
   ol.steps li { margin-bottom: .5rem; }
-  .finding { border-left: 4px solid var(--orange); background: var(--bg); padding: .6rem 1rem; margin: .9rem 0 0; }
+  .finding { border-left: 4px solid var(--orange); background: var(--bg); padding: .75rem 1rem; margin: 1rem 0 0; }
   .divider { height: 1px; background: var(--line); margin: 3.5rem auto; max-width: 600px; }
 
   /* Cooling-loop diagram */
@@ -141,8 +186,10 @@
     section { padding: 18pt 0; }
     #hero, footer { background: #fff !important; color: #000; }
     #hero h1, #hero .summary, #hero .meta, footer { color: #000 !important; }
-    .headline { color: var(--navy) !important; }
-    .band-alt, .band .card, .band-alt .card { background: #fff !important; }
+    .headline, .subhead { color: var(--navy) !important; }
+    .band-alt, .band .card, .band-alt .card, .metric-box { background: #fff !important; color: #000 !important; }
+    .metric-box strong { color: var(--navy) !important; }
+    .metric-box span { color: #000 !important; }
     .card { break-inside: avoid; }
     h2::after { margin-bottom: 12pt; }
     a { color: #000; text-decoration: none; }
@@ -157,10 +204,11 @@
     <a class="brand" href="#hero">Christopher Terry</a>
     <nav aria-label="Sections">
       <ul>
+        <li><a href="#standards">Standards</a></li>
         <li><a href="#story">Story</a></li>
+        <li><a href="#project">Case Studies</a></li>
         <li><a href="#experience">Experience</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#project">Projects</a></li>
+        <li><a href="#skills">Credentials</a></li>
         <li><a href="#values">Values</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -174,18 +222,47 @@
 <section id="hero" aria-labelledby="hero-title">
   <div class="wrap">
     <h1 id="hero-title">Christopher Terry</h1>
-    <p class="headline">Technical Troubleshooter &amp; Safety Trainer | Systems Diagnostics, Root Cause Analysis &amp; Procedures People Actually Follow</p>
-    <p class="summary">I find the real cause behind problems that keep coming back, then turn what I learn into procedures people can actually follow. Thirteen years as a safety manager training 400+ workers, followed by eight years diagnosing automotive and industrial equipment.</p>
+    <p class="headline">Critical Systems Reliability &amp; Diagnostics Specialist</p>
+    <p class="subhead">Electrical &amp; Cooling Troubleshooting · NFPA 70E &amp; Governed MOPs/SOPs</p>
+    <p class="summary">Thirteen years governing OSHA and NFPA 70E safety compliance and training 400+ workers, followed by eight years diagnosing industrial electrical, hydraulic, and cooling systems across Dallas–Fort Worth.</p>
     <div class="hero-actions">
-      <a class="btn" href="#contact">Contact Me</a>
+      <a class="btn" href="#project">View Reliability Case Studies</a>
       <a class="btn btn-outline" href="Christopher-Terry-Resume.pdf" download>Download Resume (PDF)</a>
+      <a class="btn btn-outline" href="#contact">Contact</a>
     </div>
-    <p class="meta">Grapevine, TX · Dallas–Fort Worth</p>
+    <p class="meta">Grapevine, TX (DFW) · Critical Facilities Operations, Safety Training &amp; Technical Knowledge Systems</p>
   </div>
 </section>
 
-<!-- 2. PROFESSIONAL STORY -->
-<section id="story" class="band-alt" aria-labelledby="story-title">
+<!-- 2. ENGINEERING & OPERATING STANDARDS -->
+<section id="standards" class="band-alt" aria-labelledby="standards-title">
+  <div class="wrap">
+    <h2 id="standards-title">Engineering &amp; Operating Standards</h2>
+    <div class="narrow">
+      <figure class="quote">
+        <blockquote><p>“Separate observation from assumption—measure the system state before changing a component.”</p></blockquote>
+        <figcaption>Core Diagnostic Rule</figcaption>
+      </figure>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <h3>Written Procedures Over Tribal Knowledge</h3>
+        <p>Complex electrical and cooling interventions require unambiguous MOPs, SOPs, and step-by-step verification sheets so any qualified technician reaches the identical outcome.</p>
+      </div>
+      <div class="card">
+        <h3>Defined Scope &amp; Pre-Flight Verification</h3>
+        <p>Thirteen years of lockout/tagout (29 CFR 1910.147) and NFPA 70E enforcement built a strict pre-work habit: confirm task boundaries, verify zero-energy state, and validate adjacent live protections before touching hardware.</p>
+      </div>
+      <div class="card">
+        <h3>System Mapping Before Intervention</h3>
+        <p>Treating symptoms wastes parts and extends downtime. I map upstream dependencies, isolate branches, and verify feedback loops before executing repairs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. PROFESSIONAL STORY -->
+<section id="story" class="band" aria-labelledby="story-title">
   <div class="narrow">
     <h2 id="story-title">Professional Story</h2>
     <figure class="quote">
@@ -193,38 +270,136 @@
       <figcaption>Christopher Terry</figcaption>
     </figure>
     <div class="story-block">
-      <p class="eyebrow">Past</p>
-      <p>For thirteen years I ran safety programs at Facility Solutions Group, delivering OSHA outreach training to 400+ people and writing the lockout/tagout procedures and job safety plans that crews used on site. I then moved into hands-on repair: automotive mechanical and electrical systems, and later field service on industrial collision-repair equipment, where I traced repeat failures back to their source.</p>
+      <p class="eyebrow">Stage 1 · Procedural &amp; Safety Governance (2003–2016)</p>
+      <p>For thirteen years in Dallas at Facility Solutions Group, I built and enforced the human and compliance control layer for field crews—delivering OSHA 10- and 30-Hour training to 400+ workers, managing NFPA 70E electrical safety and LOTO programs, writing job-specific safety plans (JSSP/JHA), and leading post-incident root-cause investigations.</p>
     </div>
     <div class="story-block">
-      <p class="eyebrow">Present</p>
-      <p>In 2026 I completed the Specialisterne USA Academy (IT &amp; AI Fundamentals). It added IT support and AI tools to the habit I already had: isolate, measure, verify, document.</p>
+      <p class="eyebrow">Stage 2 · Physical Systems Diagnostics (2016–2026)</p>
+      <p>I completed technical coursework at UT Arlington and Tarrant County College (2016–2019) and spent eight years diagnosing automotive and industrial hydraulic, electrical, and closed-loop cooling equipment across DFW—converting OEM manuals (Identifix, ALLDATA) into repeatable repair workflows.</p>
     </div>
     <div class="story-block">
-      <p class="eyebrow">Future</p>
-      <p>I'm looking for work where finding root causes and writing clear procedures matter: reliability and field service, product validation and testing, safety training, data center facilities, or technical support in the Dallas–Fort Worth area.</p>
+      <p class="eyebrow">Stage 3 · Digital Diagnostics &amp; Knowledge Codification (2026–Present)</p>
+      <p>Late-2026 IT and AI Fundamentals training at Specialisterne USA Academy and IBM SkillsBuild extended that same <em>isolate → measure → verify → document</em> discipline into IT troubleshooting fundamentals, structured runbooks, and AI-assisted documentation. Today, my focus is DFW critical-facilities reliability, safety training, and operational knowledge systems where disciplined troubleshooting and clear procedures protect uptime.</p>
     </div>
   </div>
 </section>
 
-<!-- 3. EXPERIENCE & EDUCATION -->
+<!-- 4. CASE STUDIES -->
+<section id="project" class="band-alt" aria-labelledby="project-title">
+  <div class="wrap">
+    <h2 id="project-title">Reliability Case Studies</h2>
+
+    <div class="project-title">
+      <p class="eyebrow">Case Study 1 · Physical Cooling &amp; Hydronic Diagnostics</p>
+      <h3>Ending Repeat $1,500–$3,000 Component Swaps: Closed-Loop Hydronic &amp; Flow Diagnostics on Industrial Cooling Systems</h3>
+    </div>
+
+    <div class="metrics-strip">
+      <div class="metric-box">
+        <strong>$1,500–$3,000</strong>
+        <span>Cost of a pump or cable swap that often didn’t fix it</span>
+      </div>
+      <div class="metric-box">
+        <strong>4 Loop Variables</strong>
+        <span>Interacting flow restrictions isolated systematically</span>
+      </div>
+      <div class="metric-box">
+        <strong>Technician Training</strong>
+        <span>Shop technicians taught the causes and equipment limits</span>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h4>Problem</h4>
+        <p>Every Texas summer, service calls came in for water-cooled welders overheating. The standard field reaction was replacing the coolant pump ($1,500) or welding cable ($3,000), but the new parts often didn’t solve it.</p>
+      </div>
+      <div class="card">
+        <h4>Hypothesis</h4>
+        <p>The common assumption was an underpowered pump. My hypothesis: cumulative downstream flow resistance and degraded heat-transfer fluid were starving the pump of operating margin.</p>
+      </div>
+    </div>
+
+    <div class="card mt">
+      <h4>Diagnostic Sequence</h4>
+      <ol class="steps">
+        <li>Noticed the pumps were <em>chattering</em>.</li>
+        <li>Isolated individual branches of the closed cooling loop and measured flow in each section.</li>
+        <li>Used the welder’s own data to locate the greatest restriction.</li>
+      </ol>
+      <p class="finding"><strong>Design &amp; Reliability Finding:</strong> The pump met bench spec on paper but lacked margin for real-world static lift and hose wear. Pre-market field validation under load would have flagged the need for higher head capacity.</p>
+    </div>
+
+    <div class="card mt">
+      <h4>The Cooling Loop</h4>
+      <p>Where pump output was being lost. Orange marks the points adding hydraulic resistance.</p>
+      <ol class="loop" aria-label="Coolant path from pump to torch">
+        <li><strong>Pump</strong>Small diaphragm pump</li>
+        <li class="resist"><strong>Hoses</strong>Twist and kink with use<span class="tag">Adds resistance</span></li>
+        <li class="resist"><strong>Height &amp; Air</strong>Lift to the torch, trapped air<span class="tag">Adds resistance</span></li>
+        <li><strong>Torch</strong>Needs steady coolant flow</li>
+      </ol>
+      <p class="loop-return">↻ Coolant returns to the pump. Degraded fluid transfers less heat on every pass.</p>
+    </div>
+
+    <div class="grid-2 mt">
+      <div class="card">
+        <h4>Root Causes &amp; Corrective Action</h4>
+        <ul class="bullets">
+          <li><strong>Hose kinking:</strong> Rerouted twisted supply lines to remove mechanical pinch points.</li>
+          <li><strong>Static lift &amp; entrained air:</strong> Purged the lines with shop air.</li>
+          <li><strong>Fluid degradation:</strong> Replaced the old coolant, then taught shop technicians the causes and the equipment’s limits.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Critical Facilities Translation (CDU / CRAH)</h4>
+        <p>Closed-loop welder cooling shares failure mechanics with mission-critical hydronic cooling plants, Coolant Distribution Units (CDUs), and CRAH systems—pumps losing output to loop resistance, air-bound loops, valve/hose restriction, and degraded heat-transfer media. Isolating branch flow before swapping major assemblies prevents unnecessary downtime and parts churn.</p>
+      </div>
+    </div>
+
+    <div class="divider" role="presentation"></div>
+
+    <div class="project-title">
+      <p class="eyebrow">Case Study 2 · Governance &amp; Operational Architecture</p>
+      <h3>Designing a Bottom-Up Build Framework: Day-1 Structural Visibility, Quality Gates &amp; Manual Fallback</h3>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <h4>Operational Problem</h4>
+        <p>The workbook builds the site section by section and introduces the full layout in Week 5. As a bottom-up learner, I needed to see the finished structure before I could write content that fit it.</p>
+      </div>
+      <div class="card">
+        <h4>Architectural Solution</h4>
+        <p>Mapped the full specification into a single visual hierarchy and set up all seven sections empty on Day 1 so I could see the whole site before writing a word.</p>
+      </div>
+      <div class="card">
+        <h4>Governance &amp; Resilience</h4>
+        <p>Built case-study quality gates, a structured 3-question weekly status check-in, and an explicit manual fallback path if automated AI generation tools failed.</p>
+      </div>
+    </div>
+    <p class="loop-return"><a href="workbook-case-study.html">Read the full architecture breakdown, with diagrams →</a></p>
+  </div>
+</section>
+
+<!-- 5. EXPERIENCE & EDUCATION -->
 <section id="experience" class="band" aria-labelledby="exp-title">
   <div class="wrap">
-    <h2 id="exp-title">Experience &amp; Education</h2>
+    <h2 id="exp-title">Selected Experience &amp; Education</h2>
     <div class="stack">
       <article class="card">
         <div class="job-head"><h3>Service Technician</h3><span class="meta">Jan 2023 – Sep 2026</span></div>
         <p class="org">Car-O-Liner Southwest · DFW, TX</p>
         <ul class="bullets">
-          <li>Diagnosed and repaired industrial collision-repair equipment, including hydraulic, electrical and cooling systems, at customer sites.</li>
-          <li>Traced recurring field failures to their root causes and trained customer technicians to prevent them.</li>
+          <li>Isolated root causes across hydraulic, electrical, and closed-loop cooling failures on industrial collision-repair equipment at customer sites across DFW.</li>
+          <li>Replaced symptom-level pump and cable swaps with section-by-section flow checks and the equipment’s own data, pinpointing hose kinking, pump-to-torch height, trapped air, and worn coolant.</li>
+          <li>Trained shop technicians on site in the causes of the failures and the equipment’s limits.</li>
         </ul>
       </article>
       <article class="card">
-        <div class="job-head"><h3>Repair Technician</h3><span class="meta">Mar 2018 – Jan 2023</span></div>
+        <div class="job-head"><h3>Independent Automotive Technician (Self-Employed)</h3><span class="meta">Mar 2018 – Jan 2023</span></div>
         <p class="org">All Automotive TX · Midlothian, TX</p>
         <ul class="bullets">
-          <li>Performed multi-point safety, mechanical and electrical inspections using structured checklists.</li>
+          <li>Performed multi-point safety, mechanical, and electrical inspections using structured checklists.</li>
           <li>Turned OEM technical data (Identifix, ALLDATA) into step-by-step service plans.</li>
         </ul>
       </article>
@@ -232,9 +407,8 @@
         <div class="job-head"><h3>Safety Manager</h3><span class="meta">May 2003 – Dec 2016</span></div>
         <p class="org">Facility Solutions Group · Dallas, TX</p>
         <ul class="bullets">
-          <li>Delivered OSHA 10- and 30-Hour Outreach training to 400+ personnel as an OSHA 500 authorized trainer.</li>
-          <li>Built and ran company OSHA, EPA and NFPA 70E electrical safety compliance programs.</li>
-          <li>Wrote lockout/tagout procedures, job-specific safety plans (JSSP/JHA) and onboarding curricula.</li>
+          <li>Built and ran company OSHA, EPA, and NFPA 70E electrical safety compliance programs over 13 years, training 400+ field personnel as an OSHA 500 authorized trainer.</li>
+          <li>Authored lockout/tagout (LOTO) procedures, job-specific safety plans (JSSP/JHA), and onboarding curricula.</li>
           <li>Led post-incident root-cause investigations and on-site safety audits.</li>
         </ul>
       </article>
@@ -242,12 +416,12 @@
         <div class="job-head"><h3>IT &amp; AI Fundamentals</h3><span class="meta">Sep – Nov 2026</span></div>
         <p class="org">Specialisterne USA Academy · Remote</p>
         <ul class="bullets">
-          <li>Completed training in IT support, troubleshooting and AI fundamentals.</li>
-          <li>Designed a bottom-up framework for the program's portfolio project (see Projects).</li>
+          <li>Completed structured training in IT support, systems troubleshooting, and AI fundamentals.</li>
+          <li>Built a bottom-up Day-1 scaffold with quality gates for my own portfolio project (see Case Study 2).</li>
         </ul>
       </article>
       <article class="card">
-        <h3>Coursework</h3>
+        <h3>Technical Coursework</h3>
         <ul class="bullets">
           <li>Automotive Refinishing, Tarrant County College <span class="meta">(2017–2019)</span></li>
           <li>General Studies, University of Texas at Arlington <span class="meta">(2016–2017)</span></li>
@@ -257,20 +431,20 @@
   </div>
 </section>
 
-<!-- 4. SKILLS & TRAINING -->
+<!-- 6. CREDENTIALS & CORE CAPABILITIES -->
 <section id="skills" class="band-alt" aria-labelledby="skills-title">
   <div class="wrap">
-    <h2 id="skills-title">Skills &amp; Training</h2>
+    <h2 id="skills-title">Credentials &amp; Core Capabilities</h2>
     <div class="card feature">
-      <h3>Credentials</h3>
+      <h3>Safety &amp; Regulatory Credentials</h3>
       <ul>
-        <li>Specialisterne USA Academy: IT &amp; AI Fundamentals <span class="meta">(2026)</span></li>
-        <li>OSHA 500 Authorized Trainer, Facility Solutions Group <span class="meta">(2003–2016)</span></li>
-        <li>NFPA 70E Electrical Safety</li>
+        <li><strong>NFPA 70E Electrical Safety</strong> &amp; <strong>OSHA 1910.147 Lockout/Tagout (LOTO)</strong> Governance</li>
+        <li><strong>OSHA 500 Authorized Trainer</strong> — Facility Solutions Group <span class="meta">(2003–2016, 400+ personnel trained)</span></li>
+        <li><strong>Specialisterne USA Academy:</strong> IT &amp; AI Fundamentals <span class="meta">(2026)</span></li>
       </ul>
     </div>
     <div class="card feature">
-      <h3>Certifications</h3>
+      <h3>Verified Digital Certifications</h3>
       <ul>
         <li>IBM SkillsBuild: Information Technology Fundamentals <span class="meta">(Nov 2026)</span> · <a href="https://www.credly.com/badges/b0c5a29b-e108-474d-a8c2-391cb18bdd8c" target="_blank" rel="noopener">Verify<span class="sr-only"> IBM Information Technology Fundamentals badge on Credly</span></a></li>
         <li>IBM SkillsBuild: AI Fundamentals: Foundations for Understanding AI <span class="meta">(Nov 2026)</span> · <a href="https://www.credly.com/badges/eafdf646-c553-42ec-9d38-303d5ab10486" target="_blank" rel="noopener">Verify<span class="sr-only"> IBM AI Fundamentals badge on Credly</span></a></li>
@@ -278,129 +452,31 @@
     </div>
     <div class="grid-2">
       <div class="card">
-        <h3>Technical Skills</h3>
+        <h3>Physical &amp; Facility Systems</h3>
         <ul class="bullets">
-          <li>Root cause analysis</li>
-          <li>Mechanical, electrical &amp; hydraulic diagnostics</li>
-          <li>Cooling system and flow troubleshooting</li>
-          <li>Lockout/tagout &amp; electrical safety</li>
-          <li>SOPs, runbooks &amp; technical documentation</li>
+          <li>Root cause analysis (electrical, hydraulic, closed-loop cooling)</li>
+          <li>Cooling-loop flow isolation &amp; restriction diagnostics</li>
+          <li>Lockout/tagout (LOTO) &amp; NFPA 70E boundary verification</li>
+          <li>Multi-point inspections with structured checklists</li>
+          <li>OEM technical data (Identifix, ALLDATA) &amp; equipment data</li>
         </ul>
       </div>
       <div class="card">
-        <h3>Professional Skills</h3>
+        <h3>Procedures &amp; Knowledge Architecture</h3>
         <ul class="bullets">
-          <li>Training adults (400+ trained)</li>
-          <li>Pattern recognition across repeat failures</li>
-          <li>Hazard analysis (JHA / JSSP)</li>
-          <li>Clear written procedures</li>
-          <li>AI tools for research and documentation</li>
+          <li>Methods of Procedure (MOPs) &amp; Standard Operating Procedures (SOPs)</li>
+          <li>Job Hazard Analysis (JHA / JSSP) &amp; QA verification gates</li>
+          <li>Structured troubleshooting runbooks &amp; post-incident reviews</li>
+          <li>Technical onboarding &amp; field crew instruction (400+ trained)</li>
+          <li>AI-assisted technical documentation &amp; schema structuring</li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 5. PROJECTS -->
-<section id="project" class="band" aria-labelledby="project-title">
-  <div class="wrap">
-    <h2 id="project-title">Projects</h2>
-
-    <div class="project-title">
-      <p class="eyebrow">Case Study · Field Diagnostics</p>
-      <h3>Fix the System, Not the Part: Ending Repeat Overheating on Water-Cooled Welders</h3>
-    </div>
-
-    <div class="grid-2">
-      <div class="card">
-        <h4>Problem</h4>
-        <p>Every Texas summer, service calls came in for water-cooled welders overheating. The standard fix was a new coolant pump or welding cable.</p>
-      </div>
-      <div class="card">
-        <h4>Why It Mattered</h4>
-        <p>Each call meant downtime, and customers were paying for $1,500 pumps and $3,000 cables that often didn't solve it.</p>
-      </div>
-    </div>
-
-    <div class="card mt">
-      <h4>Initial View</h4>
-      <p>The common belief was that the pump was underpowered. My hypothesis: something in the system was robbing the pump of its output.</p>
-    </div>
-
-    <div class="card mt">
-      <h4>Troubleshooting</h4>
-      <ol class="steps">
-        <li>Noticed the pumps were <em>chattering</em>, the sound of a pump fighting resistance, which others had missed.</li>
-        <li>Isolated sections of the cooling loop and measured the flow rate in each.</li>
-        <li>Used the welder's own data to calculate where the restriction was greatest.</li>
-      </ol>
-      <p class="finding"><strong>Design finding:</strong> The pump met spec on paper but had no margin for field conditions. Ordinary wear pushed it past its limit. Pre-market field testing would have shown the need for a higher-capacity pump.</p>
-    </div>
-
-    <div class="card mt">
-      <h4>The Cooling Loop</h4>
-      <p>Where the pump's output was being lost. Orange marks the points that add resistance.</p>
-      <ol class="loop" aria-label="Coolant path from pump to torch">
-        <li><strong>Pump</strong>Small diaphragm pump</li>
-        <li class="resist"><strong>Hoses</strong>Twist and kink with use<span class="tag">Adds resistance</span></li>
-        <li class="resist"><strong>Height &amp; Air</strong>Lift to the torch, trapped air<span class="tag">Adds resistance</span></li>
-        <li><strong>Torch</strong>Needs steady coolant flow</li>
-      </ol>
-      <p class="loop-return">↻ Coolant returns to the pump. Worn coolant cools less on every pass.</p>
-    </div>
-
-    <div class="card mt">
-      <h4>Root Causes</h4>
-      <ul class="bullets">
-        <li>Hoses twisting and kinking from handling, the way a power cord coils when it's always twisted in one direction</li>
-        <li>Height difference between the pump and the torch</li>
-        <li>Air trapped in the lines</li>
-        <li>Worn-out coolant that had lost its cooling capacity</li>
-      </ul>
-    </div>
-
-    <div class="card mt">
-      <h4>Fix &amp; Verification</h4>
-      <p>Untwisted or rerouted hoses, purged lines with shop air and replaced old coolant. Then I taught the shop technicians what was really causing the overheating and the limits of their equipment, so they could prevent it themselves instead of waiting for a service call.</p>
-    </div>
-
-    <div class="grid-2 mt">
-      <div class="card">
-        <h4>Role of AI</h4>
-        <p>Later used AI to explore a lower-resistance cooling design concept.</p>
-      </div>
-      <div class="card">
-        <h4>Lesson</h4>
-        <p>You don't treat a smoker's cough with cough syrup. You get them to stop smoking. Find the real cause. Testing a product under real-world conditions before launch catches what a spec sheet can't.</p>
-      </div>
-    </div>
-
-    <div class="divider" role="presentation"></div>
-
-    <div class="project-title">
-      <p class="eyebrow">Training Design · Specialisterne USA Academy</p>
-      <h3>A Bottom-Up Path Through the Portfolio Course</h3>
-    </div>
-    <div class="grid-3">
-      <div class="card">
-        <h4>Problem</h4>
-        <p>The course built the portfolio site section by section and showed the finished page only near the end. For learners who need to see the whole structure first, that made it hard to know how the parts fit.</p>
-      </div>
-      <div class="card">
-        <h4>What I Did</h4>
-        <p>Mapped the course workbook into a structure I could see whole, then wrote an opt-in second path: deploy seven empty, labeled sections on day one and fill them as lessons arrive.</p>
-      </div>
-      <div class="card">
-        <h4>What It Includes</h4>
-        <p>A manual fallback if the AI builder fails, two quality gates for case studies, a three-question Friday check-in, and the same graduation standards as the main path.</p>
-      </div>
-    </div>
-    <p class="loop-return"><a href="workbook-case-study.html">Read the full case study, with illustrations →</a></p>
-  </div>
-</section>
-
-<!-- 6. WORK STYLE & VALUES -->
-<section id="values" class="band-alt" aria-labelledby="values-title">
+<!-- 7. WORK STYLE & VALUES (restored from live site) -->
+<section id="values" class="band" aria-labelledby="values-title">
   <div class="wrap">
     <h2 id="values-title">Work Style &amp; Values</h2>
     <div class="narrow">
@@ -427,25 +503,23 @@
       <h3>How I Work Best</h3>
       <ul class="bullets">
         <li>A live demonstration first, followed by written step-by-step procedures</li>
-        <li>Clear, specific goals and well-defined task boundaries</li>
-        <li>A focused, lower-noise workspace</li>
         <li>Time to map a system before acting on it</li>
       </ul>
     </div>
   </div>
 </section>
 
-<!-- 7. CONTACT -->
+<!-- 8. CONTACT -->
 <section id="contact" class="band" aria-labelledby="contact-title">
   <div class="narrow">
     <h2 id="contact-title">Contact</h2>
-    <p>Open to reliability, field service, product testing, safety training, data center facilities and technical support roles in the Dallas–Fort Worth area.</p>
+    <p>Grapevine, TX · Available for on-site Critical Facilities Operations, Safety Training, and Technical Knowledge Systems roles across Dallas–Fort Worth.</p>
     <a class="btn" href="mailto:chrisjterry.it@gmail.com">Email Me</a>
     <ul class="contact-list">
       <li><a href="mailto:chrisjterry.it@gmail.com">chrisjterry.it@gmail.com</a></li>
-      <li><a href="Christopher-Terry-Resume.pdf" download>Resume (PDF)</a></li>
-      <li><a href="https://www.linkedin.com/in/chris-terry-safetytr">linkedin.com/in/chris-terry-safetytr</a></li>
-      <li><a href="https://github.com/chrisjterryit">github.com/chrisjterryit</a></li>
+      <li><a href="Christopher-Terry-Resume.pdf" download>Download Resume (PDF)</a></li>
+      <li><a href="https://www.linkedin.com/in/chris-terry-safetytr" target="_blank" rel="noopener">linkedin.com/in/chris-terry-safetytr</a></li>
+      <li><a href="https://github.com/chrisjterryit" target="_blank" rel="noopener">github.com/chrisjterryit</a></li>
     </ul>
   </div>
 </section>
